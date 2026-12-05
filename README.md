@@ -37,8 +37,8 @@ The full install is ~30 MB packaged. Fetch and extract directly on the
 SCO box:
 
 ```sh
-# On the SCO box (assumes curl-with-TLS is on PATH — see curl-sco):
-curl -LO https://github.com/tachytelic/Python-2.7.18-for-SCO-OpenServer-5/releases/download/v1.0.0/python-2.7.18-sco.tar.gz
+# On the SCO box (needs curl 7.88.1 installed — see curl-sco):
+/usr/local/bin/curl -LO https://github.com/tachytelic/Python-2.7.18-for-SCO-OpenServer-5/releases/download/v1.0.0/python-2.7.18-sco.tar.gz
 gtar xzf python-2.7.18-sco.tar.gz
 # or with stock tools: gunzip -c python-2.7.18-sco.tar.gz | /usr/bin/tar xf -
 mv py_install /usr/local/python-2.7.18
